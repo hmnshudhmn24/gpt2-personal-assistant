@@ -1,17 +1,3 @@
----
-language: en
-license: apache-2.0
-datasets: daily_dialog
-pipeline_tag: text-generation
-library_name: transformers
-tags:
-  - gpt2
-  - conversational
-  - chatbot
-  - nlp
-base_model: gpt2
----
-
 # GPT-2 Personal Assistant
 
 **Model repo:** `hmnshudhmn24/gpt2-personal-assistant`
@@ -22,7 +8,6 @@ A lightweight conversational assistant based on **GPT-2**, fine-tuned on the **D
 - **Task:** Conversational text generation / Chatbot
 - **Dataset used for demo:** daily_dialog (small subset used in training script for quick demo)
 - **Language:** English
-- **License:** Apache-2.0
 
 ## How to use (inference)
 
@@ -53,6 +38,3 @@ This script fine-tunes `gpt2` on a subset of the DailyDialog dataset and saves t
 - GPT-2 is a general-purpose LM; it can generate incorrect or unsafe outputs. Do not rely on it for critical advice.
 - For production, use larger datasets, more epochs, and safety filtering.
 - If uploading to Hugging Face, include `pytorch_model.bin` (weights) after training.
-
-## License
-Apache-2.0
