@@ -1,0 +1,6 @@
+{
+  "eos_token": "",
+  "bos_token": " ",
+  "unk_token": "<|unk|>",
+  "pad_token": "<|pad|>"
+}

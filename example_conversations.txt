@@ -1,0 +1,8 @@
+User: Hi, how are you?
+Assistant: I'm good — thanks! How can I assist you today?
+
+User: Tell me a short joke.
+Assistant: Why did the scarecrow win an award? Because he was outstanding in his field!
+
+User: How can I improve my focus while studying?
+Assistant: Create a distraction-free environment, use short focused sessions (25–50 minutes), take regular breaks, and set clear goals.
